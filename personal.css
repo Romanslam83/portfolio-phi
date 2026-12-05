@@ -1,0 +1,126 @@
+body{
+    font-family: 'Poppins' sans-serif;
+    background-color: #1a1a2e;
+    color: rgb(82, 184, 167);
+}
+.text-cyyn{
+    color: #6bd4e2 !important;
+}
+.btn-cyan{
+    background-color: #00d2ff;
+    color: #1a1a2e;
+    font-weight: 600;
+    border: none;
+    transition: 0.3s
+}
+.btn-cyan:hover{
+    background-color: #00deee;
+    color: #1a1a2e;
+}
+
+.navbar{
+    border-color: transparent !important;
+    padding-top: 20px;
+}
+.navbar-brand i {
+    color: #00d2ff;
+}
+.nav-link{
+    color: #ffffff !important;
+    font-weight: 500;
+    margin-left: 15px;
+}
+.nav-link:hover, .nav-link.active{
+    color: #00d2ff;
+}
+
+.hero-section{
+    padding: 80px 0;
+}
+.hero-title{
+    font-size: 3.5rem;
+    font-weight: 700;
+}
+.hero-subtitle{
+    font-size: 1rem;
+    color: #cccccc;
+    line-height: 1.6;
+}
+.social-icons a {
+    color: #ffffff;
+    font-size: 1.5rem;
+    margin-right: 15px;
+    transition: 0.3s;
+    text-decoration: none;
+}
+.social-icons a:hover {
+    color: #00d2ff;
+}
+.profile-img{
+    border-radius: 10px;
+    border: 2px solid #2a2a4b;
+    max-width: 100%;
+}
+.profile-img{
+    border-color: #16213e;
+    border: 2px solid #2a2a4b;
+    max-width: 100%;
+}
+.portfolio-card{
+    background-color: #16213e;
+    border: 1px solid #2a2a4b;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+.portfolio-img{
+    border-radius: 8px;
+    border: 1px solid #444;
+}
+.tech-badge{
+    background-color: #2a2a4b;
+    color: #fff;
+    font-size: 0.8rem;
+    padding: 5px 12px;
+    border-radius: 5px;
+    margin-right: 5px;
+    margin-bottom: 5px;
+    display: inline-block;
+}
+.section-title{
+    text-align: center;
+    font-weight: 700;
+    margin-bottom: 40px;
+    font-size: 2.5rem;
+}
+.contact-form-wrapper{
+    border: 1px solid #2a2a4b;
+    border-radius: 5px;
+    padding: 30px;
+}
+.form-control{
+    background-color: transparent;
+    color: white !important;
+    border: 1px solid #6c757d;
+}
+.form-control::placeholder{
+    color: #888 !important;
+}
+.form-control:focus{
+    background-color: transparent !important;
+    color: white !important;
+    border-color: #00d2ff !important;
+}
+.footer{
+    border-top: 1px solid #2a2a4b;
+    background-color: #1a1a2e;
+}
+.logo{
+    width: 100px;
+}
+img{
+    width: 400px;
+}
+.banner-container{
+    height: 80vh;
+}
